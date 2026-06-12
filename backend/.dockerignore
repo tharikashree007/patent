@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+*.pyo
+.env
+.git
+.gitignore
+*.md
+tests/
+chroma_db/
+uploads/
+reports/
+*.db
+.pytest_cache/
+.coverage
